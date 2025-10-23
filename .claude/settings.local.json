@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"X:\\FDM FRONTEND\\FDM_Frontend\\src\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
